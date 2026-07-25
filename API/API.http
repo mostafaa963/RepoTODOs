@@ -1,0 +1,45 @@
+@API_HostAddress = http://localhost:5003
+
+GET {{API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Get all todos
+GET {{API_HostAddress}}/api/todos
+Accept: application/json
+
+###
+
+# Create a new todo
+POST {{API_HostAddress}}/api/todos
+Content-Type: application/json
+
+{
+  "title": "Learn ASP.NET Core EF Core",
+  "description": "Create a todo table and connect it to SQL Server using Entity Framework Core."
+}
+
+###
+
+# Get a single todo by ID (replace 1 with actual ID if different)
+GET {{API_HostAddress}}/api/todos/1
+Accept: application/json
+
+###
+
+# Update the todo item (replace 1 with actual ID)
+PUT {{API_HostAddress}}/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Learn ASP.NET Core EF Core (Updated)",
+  "description": "Create a todo table and connect it to SQL Server, then build REST APIs.",
+  "isCompleted": true
+}
+
+###
+
+# Delete the todo item (replace 1 with actual ID)
+DELETE {{API_HostAddress}}/api/todos/1
+
